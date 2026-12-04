@@ -1,16 +1,15 @@
-## Hi there 👋
+```csharp
+Player.Initialize();
+```
 
-<!--
-**LuigiNery02/LuigiNery02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Luigi Nery
 
-Here are some ideas to get you started:
+Game developer from Brazil, making games since 2020. I work across the whole development process, from the first idea to a playable build, mostly with Unity and C#.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also build websites with HTML, CSS and JavaScript.
+
+Everything I've made is in my portfolios:
+
+🎮 [Game Development Portfolio](https://luiginery02.github.io)
+
+🌐 [Frontend Portfolio](https://luigineryportfolio.netlify.app)
