@@ -10,6 +10,6 @@ I also build websites with HTML, CSS and JavaScript.
 
 Everything I've made is in my portfolios:
 
-🎮 [Game Development Portfolio](https://luiginery02.github.io)
+🎮 [Game Development Portfolio](https://luiginery.com)
 
 🌐 [Frontend Portfolio](https://luigineryportfolio.netlify.app)
