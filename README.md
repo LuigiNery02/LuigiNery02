@@ -4,7 +4,7 @@ Player.Initialize();
 
 ## Luigi Nery
 
-Game developer from Brazil, making games since 2020. I work across the whole development process, from the first idea to a playable build, mostly with Unity and C#.
+Game developer from Brazil, making games since 2020. I work across many areas of game development, and my main tools are Unity and C#.
 
 I also build websites with HTML, CSS and JavaScript.
 
